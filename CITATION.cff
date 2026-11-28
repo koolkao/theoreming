@@ -17,5 +17,6 @@ abstract: >-
 version: 0.1.0
 date-released: 2026-11-28
 license: Apache-2.0
+doi: 10.5281/zenodo.24632672
 repository-code: "https://github.com/koolkao/theoreming"
 keywords: [Lean 4, Mathlib, formal proof, list colouring, Menger's theorem, Littlewood-Offord, Hoeffding inequality, Chinese remainder theorem, Cayley graphs]

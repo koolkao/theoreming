@@ -54,4 +54,4 @@ is credited in its module docstring. The Lean code was written by Claude Code ag
 Claude Opus 5.5) directed by Ming-Chih Kao, who is responsible for it. Licence: Apache-2.0
 (`LICENSE`, `NOTICE`).
 
-Cite: `CITATION.cff` (Zenodo DOI: pending).
+Cite: `CITATION.cff`. Zenodo: doi:10.5281/zenodo.24632672 (all versions); v0.1.0 is doi:10.5281/zenodo.24632673.
