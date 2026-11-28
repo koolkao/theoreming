@@ -1,0 +1,20 @@
+{
+  "title": "Gleanings: reusable Lean 4 lemmas from machine-checked proofs",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "creators": [
+    {"name": "Kao, Ming-Chih", "orcid": "0000-0001-7274-9430"}
+  ],
+  "description": "A Lean 4 / Mathlib library (Lean v4.33.1, Mathlib 0df444a; axioms propext, Classical.choice, Quot.sound only) collecting general lemmas first proved inside larger formalizations by the author: a coefficient formula for multivariate polynomials (a case of Schauz's formula) and a graph-polynomial choosability theorem; Menger's theorem (vertex form, Göring's proof); Weber's lemma that the anticore of a set function lies in the convex hull of its greedy vectors; uniform covers of Cayley graphs by Hamiltonian paths; Erdős's Littlewood-Offord bound; Hoeffding's inequality for sign sums by counting and a smoothed small-ball identity; DFT injectivity relative to a set of primes; the Chinese remainder theorem for pairwise compatible congruences; characteristic polynomials of metacyclic monomial matrices. Each module names its mathematical source and the repository or Left to Solve pull request it was extracted from. The Lean code was written by Claude Code agents (Anthropic's Claude Opus 5.5) directed by the author, who is responsible for it.",
+  "license": "Apache-2.0",
+  "keywords": ["Lean 4", "Mathlib", "formal proof", "list colouring", "Menger's theorem", "Littlewood-Offord", "Hoeffding inequality", "Chinese remainder theorem", "Cayley graphs"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.24628619", "relation": "isDerivedFrom", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.24605477", "relation": "isDerivedFrom", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.24613777", "relation": "isDerivedFrom", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.24622335", "relation": "isDerivedFrom", "scheme": "doi"},
+    {"identifier": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/7971", "relation": "isDerivedFrom", "scheme": "url"},
+    {"identifier": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8980", "relation": "isDerivedFrom", "scheme": "url"},
+    {"identifier": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/7746", "relation": "isDerivedFrom", "scheme": "url"}
+  ]
+}

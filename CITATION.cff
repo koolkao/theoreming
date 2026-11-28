@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this library, please cite it as below, and cite the mathematical sources named in each module."
+title: "Gleanings: reusable Lean 4 lemmas from machine-checked proofs"
+authors:
+  - family-names: Kao
+    given-names: Ming-Chih
+    orcid: "https://orcid.org/0000-0001-7274-9430"
+type: software
+abstract: >-
+  A Lean 4 / Mathlib library collecting general lemmas first proved inside larger formalizations:
+  a coefficient formula and a graph-polynomial choosability theorem, Menger's theorem (vertex form),
+  Weber's lemma on greedy vectors, Hamiltonian-path covers of Cayley graphs, Erdős's Littlewood-Offord
+  bound, Hoeffding's inequality for sign sums and a smoothed small-ball identity, DFT injectivity relative
+  to a set of primes, the CRT for pairwise compatible congruences, and characteristic polynomials of
+  monomial matrices. Lean v4.33.1, Mathlib 0df444a; axioms propext, Classical.choice, Quot.sound.
+  Written by Claude Code agents directed by the author, who is responsible for the work.
+version: 0.1.0
+date-released: 2026-11-28
+license: Apache-2.0
+repository-code: "https://github.com/koolkao/gleanings"
+keywords: [Lean 4, Mathlib, formal proof, list colouring, Menger's theorem, Littlewood-Offord, Hoeffding inequality, Chinese remainder theorem, Cayley graphs]
