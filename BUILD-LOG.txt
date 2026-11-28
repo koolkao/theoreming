@@ -1,25 +1,24 @@
-BUILD LOG: fresh-clone build, 2026-11-28T15:11:34Z, commit 842601c
+BUILD LOG: fresh-clone build, 2026-11-28T16:48:11Z, commit 45858f5 (version 0.1.0)
 
 Clone: git clone of this repository. Toolchain leanprover/lean4:v4.33.1; Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
 Dependencies NOT downloaded: .lake/packages was an APFS copy-on-write copy of a local checkout's packages pinned to the same
 Mathlib revision (prebuilt Mathlib oleans). A normal build is: lake exe cache get && lake build.
 
-Command: lake build   (rc=0, 84 s wall; all 10 Theoreming modules built from source; 40 linter warnings, no errors)
-✔ [8706/8717] Built Theoreming.ListColouring.Coefficient (42s)
-⚠ [8707/8717] Built Theoreming.NumberTheory.DFTInjective (42s)
-⚠ [8708/8717] Built Theoreming.Combinatorics.GreedyVectors (42s)
-✔ [8709/8717] Built Theoreming.Probability.SignSums (42s)
-✔ [8710/8717] Built Theoreming.Matrix.MonomialCharpoly (42s)
-⚠ [8711/8717] Built Theoreming.Combinatorics.Menger (43s)
-✔ [8712/8717] Built Theoreming.Probability.LittlewoodOfford (43s)
-⚠ [8713/8717] Built Theoreming.Combinatorics.CayleyHamiltonianCover (44s)
-⚠ [8714/8717] Built Theoreming.NumberTheory.GeneralizedCRT (9.4s)
-✔ [8715/8717] Built Theoreming.ListColouring.GraphPolynomial (9.7s)
-✔ [8716/8717] Built Theoreming (5.0s)
+Command: lake build   (rc=0, 277 s wall on a loaded machine; all 10 Theoreming modules built from source; 40 linter warnings, no errors)
+✔ [8706/8717] Built Theoreming.ListColouring.Coefficient (129s)
+✔ [8707/8717] Built Theoreming.Probability.SignSums (129s)
+⚠ [8708/8717] Built Theoreming.NumberTheory.DFTInjective (129s)
+⚠ [8709/8717] Built Theoreming.Combinatorics.GreedyVectors (129s)
+✔ [8710/8717] Built Theoreming.Matrix.MonomialCharpoly (130s)
+✔ [8711/8717] Built Theoreming.Probability.LittlewoodOfford (130s)
+⚠ [8712/8717] Built Theoreming.Combinatorics.Menger (130s)
+⚠ [8713/8717] Built Theoreming.Combinatorics.CayleyHamiltonianCover (131s)
+⚠ [8714/8717] Built Theoreming.NumberTheory.GeneralizedCRT (66s)
+✔ [8715/8717] Built Theoreming.ListColouring.GraphPolynomial (66s)
+✔ [8716/8717] Built Theoreming (32s)
 Build completed successfully (8717 jobs).
 
 Command: lake env lean scripts/Axioms.lean   (rc=0)
-gate: busy=11/14 waited=2s freeGB=16 at 2026-11-28T15:09:53Z
 'Theoreming.ListColouring.coeff_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Theoreming.ListColouring.exists_eval_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Theoreming.ListColouring.isKChoosable_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
