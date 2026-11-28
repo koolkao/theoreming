@@ -1,4 +1,4 @@
-import Gleanings.ListColouring.Coefficient
+import Theoreming.ListColouring.Coefficient
 
 /-!
 # A graph-polynomial list-colouring theorem
@@ -11,7 +11,7 @@ Abstract setting: every vertex `v` lies in a `k`-element set `Q v`, any two dist
 The polynomial is `P = ∏_v ∏_{w ∈ Q v ∖ {v}} (x_v - x_w)`. By `TaoCA.coeff_eq_sum` with
 `B_v = B`, its coefficient at `∏ x_v ^ (k - 1)` is the number of `c ∈ B^V` with `P(c) ≠ 0`,
 which is positive (`c₀`), and the Combinatorial Nullstellensatz finishes
-(`Gleanings.ListColouring.exists_eval_ne_zero`; Mathlib's
+(`Theoreming.ListColouring.exists_eval_ne_zero`; Mathlib's
 `MvPolynomial.combinatorial_nullstellensatz_exists_eval_nonzero`).
 
 Mathematics: the argument in the proof of Theorem 2.1 of R. Tao, arXiv:2611.20947 (2026), after
@@ -23,7 +23,7 @@ Origin: koolkao/tao-circular-arc-lean (`lean/TaoCA/GraphPoly.lean`, v1.0.0, DOI
 
 open Finset MvPolynomial
 
-namespace Gleanings.ListColouring
+namespace Theoreming.ListColouring
 
 variable {V : Type*} [Fintype V] [DecidableEq V]
 
@@ -166,4 +166,4 @@ theorem isKChoosable_of_cover (G : SimpleGraph V) (k : ℕ) (hk : 1 ≤ k) (Q : 
   · exact hs u v h hne.symm (by rw [← hns u, ← hns v, heq])
   · exact hs v u h hne (by rw [← hns v, ← hns u, heq])
 
-end Gleanings.ListColouring
+end Theoreming.ListColouring

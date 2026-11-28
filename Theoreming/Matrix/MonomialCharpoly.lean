@@ -9,7 +9,7 @@ Complex model of the representations in Colantonio–Lauret (arXiv:2602.12939, T
 index type `J × ZMod d`; `A` acts diagonally by `ξ ^ val (k j * r ^ u)`, `B` acts by `ω₀ • S` with `S` the cyclic shift
 `(j, u) ↦ (j, u + 1)` (conjugate to Wolf's `π_{k,l}` when `ω₀ ^ d = ω`). We prove: if `d` is prime and the multisets
 `{k₁ j * r₁ ^ u}` and `{k₂ j * r₂ ^ u}` coincide, then `A₁ ^ a * B ^ b` and `A₂ ^ a * B ^ b` have the same
-characteristic polynomial for all `a b` (`Gleanings.MonomialCharpoly.charpoly_eq`). Tools: `A^x`
+characteristic polynomial for all `a b` (`Theoreming.MonomialCharpoly.charpoly_eq`). Tools: `A^x`
 is diagonal, `S A^x = A^{x r} S`, and when `1 - r^b` is a unit, `A^a B^b` is conjugate to `B^b`
 (`charpoly_unit_case`). `relation` checks `B A = A^r B`; `example17` is the dimension-17 instance.
 
@@ -19,7 +19,7 @@ Origin: koolkao/cl-q53-isospectral-space-forms (`lean/Thm1.lean`, v0.5.0, DOI
 
 open Matrix Polynomial
 
-namespace Gleanings.MonomialCharpoly
+namespace Theoreming.MonomialCharpoly
 
 variable {R : Type*} [CommRing R] {m d : ℕ} [NeZero m] [NeZero d] {J : Type*} [Fintype J] [DecidableEq J]
 
@@ -190,4 +190,4 @@ theorem example17 {ξ ω₀ : R} (hξ : ξ ^ 91 = 1) (a b : ℕ) :
     (IsUnit.of_mul_eq_one (85 : ZMod 91) (by decide)) (IsUnit.of_mul_eq_one (57 : ZMod 91) (by decide))
     (by decide) a b
 
-end Gleanings.MonomialCharpoly
+end Theoreming.MonomialCharpoly

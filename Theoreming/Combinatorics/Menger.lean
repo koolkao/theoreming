@@ -5,7 +5,7 @@ import Mathlib
 
 For finite sets `A B` of vertices of a finite simple graph `G`: if every set `S` meeting all
 `A`–`B` paths has at least `k` elements, there are `k` pairwise vertex-disjoint `A`–`B` paths
-(`Gleanings.Menger.menger`); they can be taken to meet `A` only in their first vertex and `B` only in
+(`Theoreming.Menger.menger`); they can be taken to meet `A` only in their first vertex and `B` only in
 their last (`menger_trim`). Paths are lists of vertices (`ABP`).
 
 Proof: Göring's edge-deletion induction (F. Göring, "Short proof of Menger's theorem",
@@ -15,7 +15,7 @@ Origin: Left to Solve PR #7971 (Bondy's conjecture, `large_explicit`), by @koolk
 27 Nov 2026; extracted unchanged apart from the namespace.
 -/
 
-namespace Gleanings.Menger
+namespace Theoreming.Menger
 open SimpleGraph
 
 variable {V : Type*} [Fintype V] [DecidableEq V] {G : SimpleGraph V}
@@ -533,4 +533,4 @@ theorem menger_trim [DecidableRel G.Adj] (A B : Finset V) (k : ℕ)
   exact trim_family hP hPd
 
 
-end Gleanings.Menger
+end Theoreming.Menger

@@ -7,7 +7,7 @@ Let `T` be a set of primes `p ∣ N` with `p² ∤ N`.  A function on `ZMod N` v
 divisible by some `p ∈ T`, whose additive Fourier coefficients vanish at every frequency prime to
 all of `T`, is zero.  Proof: the coefficients at the other frequencies vanish too, by induction on
 the number of `p ∈ T` dividing the frequency (sum over the fibre `k + (N/p) i`).
-Main result: `Gleanings.DFT.eq_zero_of_dft_cop`. With `T` all prime factors of a squarefree `N` it
+Main result: `Theoreming.DFT.eq_zero_of_dft_cop`. With `T` all prime factors of a squarefree `N` it
 says: a function supported on units whose Fourier transform vanishes on units is zero.
 
 Origin: koolkao/mo503314-two-primes (`lean/UnitDFT.lean`, v1.0.0, DOI 10.5281/zenodo.24618807), by
@@ -16,7 +16,7 @@ Ming-Chih Kao; namespace changed only.
 
 open Complex Finset
 
-namespace Gleanings.DFT
+namespace Theoreming.DFT
 
 variable {N : ℕ} [NeZero N]
 
@@ -161,4 +161,4 @@ theorem eq_zero_of_dft_cop {T : Finset ℕ} (hT : GoodPrimes N T) (A : ZMod N �
     rw [smul_eq_mul, mul_comm]; congr 2; ring
   exact ZMod.dft.injective h
 
-end Gleanings.DFT
+end Theoreming.DFT

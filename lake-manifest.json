@@ -111,7 +111,7 @@
    "configFile": "lakefile.toml"
   }
  ],
- "name": "gleanings",
+ "name": "theoreming",
  "lakeDir": ".lake",
  "fixedToolchain": false
 }

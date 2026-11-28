@@ -1,10 +1,10 @@
-Gleanings
+Theoreming
 Copyright 2026 Ming-Chih Kao. Licensed under the Apache License, Version 2.0 (see LICENSE).
 
 This product includes a definition adapted from formal-conjectures
 (https://github.com/google-deepmind/formal-conjectures), Copyright 2026 The Formal Conjectures Authors,
 licensed under the Apache License, Version 2.0:
-  `Gleanings.ListColouring.IsKChoosable` (Gleanings/ListColouring/GraphPolynomial.lean) follows
+  `Theoreming.ListColouring.IsKChoosable` (Theoreming/ListColouring/GraphPolynomial.lean) follows
   `SimpleGraph.IsKChoosable` in FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Coloring/List.lean.
 
 It builds on Mathlib (https://github.com/leanprover-community/mathlib4, Apache-2.0).

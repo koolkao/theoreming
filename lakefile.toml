@@ -1,9 +1,9 @@
-name = "gleanings"
+name = "theoreming"
 version = "0.1.0"
 description = "Reusable Lean 4 lemmas extracted from machine-checked proofs: list colouring via graph polynomials, Menger's theorem, Littlewood–Offord and Hoeffding for sign sums, generalized CRT, DFT injectivity, monomial-matrix characteristic polynomials, Hamiltonian-path covers of Cayley graphs."
 keywords = ["combinatorics", "graph-theory", "probability", "number-theory", "mathlib"]
 license = "Apache-2.0"
-defaultTargets = ["Gleanings"]
+defaultTargets = ["Theoreming"]
 
 [[require]]
 name = "mathlib"
@@ -11,4 +11,4 @@ git = "https://github.com/leanprover-community/mathlib4"
 rev = "0df444a360eaa60ab8c11dca51a86af692955474"
 
 [[lean_lib]]
-name = "Gleanings"
+name = "Theoreming"

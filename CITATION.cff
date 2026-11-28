@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this library, please cite it as below, and cite the mathematical sources named in each module."
-title: "Gleanings: reusable Lean 4 lemmas from machine-checked proofs"
+title: "Theoreming: reusable Lean 4 results gathered from our formalization projects"
 authors:
   - family-names: Kao
     given-names: Ming-Chih
@@ -17,5 +17,5 @@ abstract: >-
 version: 0.1.0
 date-released: 2026-11-28
 license: Apache-2.0
-repository-code: "https://github.com/koolkao/gleanings"
+repository-code: "https://github.com/koolkao/theoreming"
 keywords: [Lean 4, Mathlib, formal proof, list colouring, Menger's theorem, Littlewood-Offord, Hoeffding inequality, Chinese remainder theorem, Cayley graphs]

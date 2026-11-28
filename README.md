@@ -1,6 +1,7 @@
-# Gleanings
+# Theoreming
 
-Reusable Lean 4 lemmas gleaned from our machine-checked proofs, collected into one library.
+Theoreming: reusable Lean 4 results gathered from our formalization projects.
+
 Each component was first written as part of a larger proof; it is collected here unchanged
 except for namespaces (and one new corollary, noted below).
 
@@ -17,10 +18,14 @@ To use it in another Lake project on the same Mathlib:
 
 ```toml
 [[require]]
-name = "gleanings"
-git = "https://github.com/koolkao/gleanings"
+name = "theoreming"
+git = "https://github.com/koolkao/theoreming"
 rev = "v0.1.0"
 ```
+
+Then `import Theoreming` (or a single module, e.g. `import Theoreming.Combinatorics.Menger`).
+The project must use the same Lean and Mathlib versions. Reservoir (reservoir.lean-lang.org)
+lists the package automatically once the repository has two GitHub stars.
 
 ## Components
 
@@ -49,4 +54,4 @@ is credited in its module docstring. The Lean code was written by Claude Code ag
 Claude Opus 5.5) directed by Ming-Chih Kao, who is responsible for it. Licence: Apache-2.0
 (`LICENSE`, `NOTICE`).
 
-Cite: `CITATION.cff`.
+Cite: `CITATION.cff` (Zenodo DOI: pending).

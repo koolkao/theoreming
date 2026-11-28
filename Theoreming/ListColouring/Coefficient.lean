@@ -5,7 +5,7 @@ import Mathlib
 
 For `k`-element sets `B v ⊆ K` and a polynomial `F` in the variables `x_v` of total degree at
 most `|V| (k - 1)`, the coefficient of `∏ x_v ^ (k - 1)` in `F` is
-`∑_{c ∈ ∏ B_v} F(c) / ∏_v ∏_{a ∈ B_v ∖ {c v}} (c v - a)` (`Gleanings.ListColouring.coeff_eq_sum`).
+`∑_{c ∈ ∏ B_v} F(c) / ∏_v ∏_{a ∈ B_v ∖ {c v}} (c v - a)` (`Theoreming.ListColouring.coeff_eq_sum`).
 The one-variable case `sum_pow_div_prod` is Lagrange interpolation (`Lagrange.coeff_eq_sum`).
 
 Mathematics: U. Schauz, "Algebraically solvable problems: describing polynomials as equivalent to
@@ -18,7 +18,7 @@ Origin: koolkao/tao-circular-arc-lean (`lean/TaoCA/Coefficient.lean`, v1.0.0, DO
 
 open Finset MvPolynomial
 
-namespace Gleanings.ListColouring
+namespace Theoreming.ListColouring
 
 /-- The one-variable identity, from Lagrange interpolation (`Lagrange.coeff_eq_sum`). -/
 theorem sum_pow_div_prod {K : Type*} [Field K] [DecidableEq K] (B : Finset K) (n : ℕ)
@@ -85,4 +85,4 @@ theorem coeff_eq_sum {σ K : Type*} [Fintype σ] [DecidableEq σ] [Field K] [Dec
   · rfl
   · exact MvPolynomial.notMem_support_iff.1 h
 
-end Gleanings.ListColouring
+end Theoreming.ListColouring

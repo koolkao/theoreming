@@ -6,7 +6,7 @@ import Mathlib
 For any set function `v : Finset ι → ℚ` (no submodularity needed), a vector `x` supported on `R`
 with `x(U) ≤ v(F ∪ U) - v(F)` for all `U ⊆ R` and equality for `U = R` (`Adm v F R x`) is a
 rational convex combination of the greedy vectors `greedy v F L`, `L` an ordering of `R`
-(`Gleanings.GreedyVectors.weber`). Constructive induction on `|R|`: split at a proper tight set, or
+(`Theoreming.GreedyVectors.weber`). Constructive induction on `|R|`: split at a proper tight set, or
 perturb along `e_i - e_j` until a proper set becomes tight.
 
 Mathematics: R. J. Weber, "Probabilistic values for games" (1988), Lemma 4; related to Edmonds
@@ -18,7 +18,7 @@ Origin: koolkao/gillibert-fair-traversal-abelian (`FTAbelian.lean`, section `Web
 
 open Finset Pointwise
 
-namespace Gleanings.GreedyVectors
+namespace Theoreming.GreedyVectors
 
 section Weber
 variable {ι : Type*} [DecidableEq ι] (v : Finset ι → ℚ)
@@ -218,4 +218,4 @@ theorem weber : ∀ (n : ℕ) (R : Finset ι), R.card = n → ∀ (F : Finset ι
 
 end Weber
 
-end Gleanings.GreedyVectors
+end Theoreming.GreedyVectors

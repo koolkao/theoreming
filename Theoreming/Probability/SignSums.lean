@@ -20,7 +20,7 @@ open Finset MeasureTheory Real FourierTransform
 
 noncomputable section
 
-namespace Gleanings.SignSums
+namespace Theoreming.SignSums
 
 /-- Fourier inversion for a Schwartz function, written as an integral. -/
 lemma schwartz_inv (ψ : SchwartzMap ℝ ℂ) (x : ℝ) :
@@ -170,6 +170,6 @@ lemma hoeffding_abs {k : ℕ} (c : Fin k → ℝ) (V : ℝ) (hV0 : 0 < V) (hV : 
   linarith
 
 
-end Gleanings.SignSums
+end Theoreming.SignSums
 
 end

@@ -1,10 +1,10 @@
 import Mathlib
-import Gleanings.NumberTheory.DFTInjective
+import Theoreming.NumberTheory.DFTInjective
 
 /-!
 # The Chinese remainder theorem for pairwise compatible congruences
 
-`Gleanings.CRT.exists_common_exponent`: congruences `K ≡ k j (mod D j)`, `j ∈ S`, that are pairwise
+`Theoreming.CRT.exists_common_exponent`: congruences `K ≡ k j (mod D j)`, `j ∈ S`, that are pairwise
 compatible (`gcd(D a, D b) ∣ k a - k b`) have a common solution `K : ℕ` (moduli need not be
 coprime). Helper: `gcd(lcm_j D j, w) ∣ lcm_j gcd(D j, w)`. Also `eq_of_cast_prime_eq`: in `ZMod N`,
 `N` squarefree, agreement modulo every prime factor gives equality.
@@ -15,9 +15,9 @@ Ming-Chih Kao; namespace changed, the MO-specific `lemma4` left out.
 
 open Finset
 
-namespace Gleanings.CRT
+namespace Theoreming.CRT
 
-open Gleanings.DFT
+open Theoreming.DFT
 
 lemma gcd_lcm_dvd {u v w : ℕ} (hu : u ≠ 0) (hv : v ≠ 0) (hw : w ≠ 0) :
     Nat.gcd (Nat.lcm u v) w ∣ Nat.lcm (Nat.gcd u w) (Nat.gcd v w) := by
@@ -99,4 +99,4 @@ lemma eq_of_cast_prime_eq (hsq : Squarefree N) {x y : ZMod N}
   exact (ZMod.val_eq_zero _).1 (Nat.eq_zero_of_dvd_of_lt hN (ZMod.val_lt _))
 
 
-end Gleanings.CRT
+end Theoreming.CRT

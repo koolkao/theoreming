@@ -4,37 +4,37 @@ Clone: git clone of this repository. Toolchain leanprover/lean4:v4.33.1; Mathlib
 Dependencies NOT downloaded: .lake/packages was an APFS copy-on-write copy of a local checkout's packages pinned to the same
 Mathlib revision (prebuilt Mathlib oleans). A normal build is: lake exe cache get && lake build.
 
-Command: lake build   (rc=0, 84 s wall; all 10 Gleanings modules built from source; 40 linter warnings, no errors)
-✔ [8706/8717] Built Gleanings.ListColouring.Coefficient (42s)
-⚠ [8707/8717] Built Gleanings.NumberTheory.DFTInjective (42s)
-⚠ [8708/8717] Built Gleanings.Combinatorics.GreedyVectors (42s)
-✔ [8709/8717] Built Gleanings.Probability.SignSums (42s)
-✔ [8710/8717] Built Gleanings.Matrix.MonomialCharpoly (42s)
-⚠ [8711/8717] Built Gleanings.Combinatorics.Menger (43s)
-✔ [8712/8717] Built Gleanings.Probability.LittlewoodOfford (43s)
-⚠ [8713/8717] Built Gleanings.Combinatorics.CayleyHamiltonianCover (44s)
-⚠ [8714/8717] Built Gleanings.NumberTheory.GeneralizedCRT (9.4s)
-✔ [8715/8717] Built Gleanings.ListColouring.GraphPolynomial (9.7s)
-✔ [8716/8717] Built Gleanings (5.0s)
+Command: lake build   (rc=0, 84 s wall; all 10 Theoreming modules built from source; 40 linter warnings, no errors)
+✔ [8706/8717] Built Theoreming.ListColouring.Coefficient (42s)
+⚠ [8707/8717] Built Theoreming.NumberTheory.DFTInjective (42s)
+⚠ [8708/8717] Built Theoreming.Combinatorics.GreedyVectors (42s)
+✔ [8709/8717] Built Theoreming.Probability.SignSums (42s)
+✔ [8710/8717] Built Theoreming.Matrix.MonomialCharpoly (42s)
+⚠ [8711/8717] Built Theoreming.Combinatorics.Menger (43s)
+✔ [8712/8717] Built Theoreming.Probability.LittlewoodOfford (43s)
+⚠ [8713/8717] Built Theoreming.Combinatorics.CayleyHamiltonianCover (44s)
+⚠ [8714/8717] Built Theoreming.NumberTheory.GeneralizedCRT (9.4s)
+✔ [8715/8717] Built Theoreming.ListColouring.GraphPolynomial (9.7s)
+✔ [8716/8717] Built Theoreming (5.0s)
 Build completed successfully (8717 jobs).
 
 Command: lake env lean scripts/Axioms.lean   (rc=0)
 gate: busy=11/14 waited=2s freeGB=16 at 2026-11-28T15:09:53Z
-'Gleanings.ListColouring.coeff_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Gleanings.ListColouring.exists_eval_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Gleanings.ListColouring.isKChoosable_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Gleanings.Menger.menger' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Gleanings.Menger.menger_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Gleanings.GreedyVectors.weber' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Gleanings.CayleyCover.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Gleanings.CayleyCover.sum_count_edgesL' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Gleanings.LittlewoodOfford.lo_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Gleanings.SignSums.hoeffding' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Gleanings.SignSums.hoeffding_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Gleanings.SignSums.avg_schwartz' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Gleanings.DFT.eq_zero_of_dft_cop' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Gleanings.CRT.exists_common_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Gleanings.CRT.eq_of_cast_prime_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Gleanings.MonomialCharpoly.charpoly_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.ListColouring.coeff_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.ListColouring.exists_eval_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.ListColouring.isKChoosable_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.Menger.menger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.Menger.menger_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.GreedyVectors.weber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.CayleyCover.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.CayleyCover.sum_count_edgesL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.LittlewoodOfford.lo_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.SignSums.hoeffding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.SignSums.hoeffding_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.SignSums.avg_schwartz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.DFT.eq_zero_of_dft_cop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.CRT.exists_common_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.CRT.eq_of_cast_prime_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theoreming.MonomialCharpoly.charpoly_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-Scan: no sorry, admit, native_decide or axiom declarations in Gleanings/.
+Scan: no sorry, admit, native_decide or axiom declarations in Theoreming/.

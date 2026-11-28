@@ -20,7 +20,7 @@ v1.3.0, DOI 10.5281/zenodo.24614389), by Ming-Chih Kao; extracted unchanged apar
 
 open Finset
 
-namespace Gleanings.CayleyCover
+namespace Theoreming.CayleyCover
 
 /-! ## Paths as step lists in an arbitrary group -/
 
@@ -313,4 +313,4 @@ lemma all_of_connected (hc : G.Connected) (X : Γ → Prop) (h1 : X 1)
 
 end Graph
 
-end Gleanings.CayleyCover
+end Theoreming.CayleyCover

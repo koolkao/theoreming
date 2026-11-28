@@ -1,5 +1,5 @@
 {
-  "title": "Gleanings: reusable Lean 4 lemmas from machine-checked proofs",
+  "title": "Theoreming: reusable Lean 4 results gathered from our formalization projects",
   "upload_type": "software",
   "version": "0.1.0",
   "creators": [

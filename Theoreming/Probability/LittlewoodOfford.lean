@@ -5,7 +5,7 @@ import Mathlib
 
 For signs `ε : ι → ℤˣ` and real weights `a` with `|a i| ≥ 1` on a nonempty set `I`, the number of
 sign vectors with `∑ ε i a i` in a half-open interval of length `2` is at most `2^|ι| / √|I|`
-(`Gleanings.LittlewoodOfford.lo_interval`). Mathematics: P. Erdős, "On a lemma of Littlewood and
+(`Theoreming.LittlewoodOfford.lo_interval`). Mathematics: P. Erdős, "On a lemma of Littlewood and
 Offord", Bull. AMS 51 (1945) 898–902, via Sperner's theorem (Mathlib's `IsAntichain.sperner`).
 Also `choose_half_sq`: `C(M, ⌊M/2⌋)² · M ≤ 4^M`.
 
@@ -17,7 +17,7 @@ open Finset Real
 
 noncomputable section
 
-namespace Gleanings.LittlewoodOfford
+namespace Theoreming.LittlewoodOfford
 
 
 /-- Signed sum. -/
@@ -201,6 +201,6 @@ theorem lo_interval {ι : Type*} [Fintype ι] [DecidableEq ι] (a : ι → ℝ) 
           _ = _ := hν'
 
 
-end Gleanings.LittlewoodOfford
+end Theoreming.LittlewoodOfford
 
 end
